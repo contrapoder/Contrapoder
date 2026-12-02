@@ -166,3 +166,17 @@ footer {
         font-size: 11px;
     }
 }
+.logo-encabezado {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px auto;
+}
+
+.logo-encabezado img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    object-fit: contain;
+}
